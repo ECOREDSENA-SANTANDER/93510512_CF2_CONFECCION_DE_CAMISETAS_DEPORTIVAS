@@ -222,7 +222,7 @@
     figure.mb-4
       .video
         iframe(width="560" height="315" src="https://www.youtube.com/embed/pTwuCeaeTVI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
-      figcaption Video: introducción al trazo y corte
+      figcaption Video. Trazo y corte textil - introducción a trazo y corte
 
     .cajon.color-secundario.p-4.mb-4
       p Después de revisar los conceptos fundamentales, consulte el video Ejemplo de tipos de tendido con diferentes características del material. En este recurso se desarrolla un ejercicio práctico que muestra la identificación de orillos, el reconocimiento del derecho y el revés de la tela, la ejecución de tendidos abiertos y cerrados, la ubicación de moldes según el hilo de la tela, el marcado de piezas, la realización de piquetes y el corte de materiales con características especiales, como telas estampadas o textiles con pelo. Este ejemplo le permitirá relacionar los conceptos técnicos con su aplicación directa en el proceso de confección.

@@ -23,9 +23,11 @@
 
     p Los riesgos laborales presentes en el entorno de confección se clasifican según su naturaleza y el mecanismo mediante el cual pueden afectar la salud. Su identificación sistemática constituye el punto de partida para la implementación de estrategias de prevención dentro del Sistema de Gestión de la Seguridad y Salud en el Trabajo (SG-SST).
 
-    .row.justify-content-start.mb-3(data-aos="zoom-in-left")
-        .col-12.col-lg-7
-          h4.bg8.py-2.w-card-text2 Riesgos físicos
+    .row.justify-content-start.mb-4(data-aos="zoom-in-left")
+      .col-sm-12.col-lg-12
+        .d-flex.align-items-center
+          img.w-card-icon(src="@/assets/curso/temas/t1/camisa.svg")
+          h3.bg2.py-2.w-card-text Riesgos físicos
 
     p Los riesgos físicos se originan en las condiciones ambientales del lugar de trabajo y actúan sobre el organismo sin necesidad de contacto directo con la fuente. En los puestos de confección, los de mayor prevalencia son los siguientes:
     
